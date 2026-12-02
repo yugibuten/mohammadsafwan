@@ -1,0 +1,7 @@
+node_modules/
+.next/
+.env*
+
+# Local source photos and macOS metadata
+photo/
+.DS_Store
